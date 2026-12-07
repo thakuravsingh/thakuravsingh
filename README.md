@@ -45,11 +45,11 @@ I'm a **Competitive Programmer** and **Backend Developer (Node.js)** who believe
 </a>
 
 ---
-
 ## 📦 Featured Repositories
 
-| Repo | Tech Stack | Status / Highlight |
+| Repo | Tech Stack | Highlight |
 | --- | --- | --- |
+| 🤖 [AI Chatbot Backend](https://github.com/thakuravsingh/ai-chatbot-backend) | Node.js, Express, MongoDB, OpenRouter, Zod, JWT | Modular ChatGPT-style backend with rolling context summarisation & 5-hour token quota tracking |
 | 🚧 **Capstone Project (Coming Soon)** | Node.js, Express, MongoDB | Currently in development |
 
 > 💙 If any of my repositories help you, a ⭐ star or 🍴 fork goes a long way!
