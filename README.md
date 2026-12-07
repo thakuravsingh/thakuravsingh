@@ -60,11 +60,11 @@ I'm a **Competitive Programmer** and **Backend Developer (Node.js)** who believe
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thakuravsingh&show_icons=true&theme=tokyonight&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=thakuravsingh&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 <br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=thakuravsingh&theme=tokyo-night&hide_border=true)](https://github.com/thakuravsingh)
+![thakuravsingh's GitHub Contribution Chart](https://ghchart.rshah.org/38BDF8/thakuravsingh)
 
 </div>
 
